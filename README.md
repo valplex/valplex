@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/valplex/ValUI" style="color:#603F8B;">anxious.cc</a>
+  <a href="https://github.com/valplex/ValUI" style="color:#603F8B;">Val UI</a>
 </p>
 
 ![](https://hit.yhype.me/github/profile?account_id=88856468)
