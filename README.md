@@ -8,7 +8,7 @@
 </a>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/?username=Slided&title_color=603F8B&text_color=603F8B&show_icons=true&bg_color=00000000&hide_border=true&icon_color=603F8B&hide_title=true&count_private=true" />
+  <img src="https://github-readme-stats.vercel.app/api/?username=antonkomarev&title_color=603F8B&text_color=603F8B&show_icons=true&bg_color=00000000&hide_border=true&icon_color=603F8B&hide_title=true&count_private=true" />
 </p>
 
 <p align="center">
