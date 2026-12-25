@@ -15,5 +15,5 @@
   <a href="https://github.com/valplex/ValUI" style="color:#603F8B;">Val UI</a>
 </p>
 
-![](https://hit.yhype.me/github/profile?account_id=88856468)
+![](https://hit.yhype.me/github/profile?account_id=1849174)
 ![Footer](https://i.imgur.com/ddjIa8X.png)
